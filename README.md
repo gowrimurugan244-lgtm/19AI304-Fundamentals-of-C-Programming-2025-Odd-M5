@@ -39,7 +39,11 @@
 ### Step 12: 
   Stop
 # Program:
+<img width="1207" height="857" alt="WhatsApp Image 2026-12-20 at 1 25 06 PM" src="https://github.com/user-attachments/assets/1c7d98cd-c830-4ebd-af77-6f86a2036987" />
+
 # Output:
+<img width="1207" height="857" alt="WhatsApp Image 2026-12-20 at 1 25 06 PM" src="https://github.com/user-attachments/assets/de58b7c6-57f1-44be-af80-29dbdb433d2c" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -77,7 +81,11 @@
 ### Step 10:
   Stop
 # Program:
+<img width="1247" height="712" alt="WhatsApp Image 2026-12-20 at 1 25 07 PM" src="https://github.com/user-attachments/assets/ab2bf62a-77ef-4231-ab86-c22ca3986b99" />
+
 # Output:
+<img width="1247" height="712" alt="WhatsApp Image 2026-12-20 at 1 25 07 PM" src="https://github.com/user-attachments/assets/1241a7ea-a2b9-4797-9f07-45bb607e915b" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -119,7 +127,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 12:
   Stop
 # Program:
+<img width="1297" height="840" alt="WhatsApp Image 2026-12-20 at 1 25 07 PM" src="https://github.com/user-attachments/assets/9c908e76-158f-4d73-9f69-7c4f84327394" />
+
 # Output:
+<img width="1297" height="840" alt="WhatsApp Image 2026-12-20 at 1 25 07 PM" src="https://github.com/user-attachments/assets/87ddbc9f-8d61-4bda-8fd2-0c320c38b480" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -161,7 +173,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 11:
   Stop
 # Program:
+<img width="1257" height="647" alt="WhatsApp Image 2026-12-20 at 1 25 08 PM" src="https://github.com/user-attachments/assets/199e992b-fe81-49a3-98e3-6d9af9558990" />
+
 # Output:
+<img width="1257" height="647" alt="WhatsApp Image 2026-12-20 at 1 25 08 PM" src="https://github.com/user-attachments/assets/87194600-8573-4c9d-b429-6c48a7cb4633" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -197,6 +213,10 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10:
   Stop
 # Program:
+<img width="1600" height="610" alt="WhatsApp Image 2026-12-20 at 1 25 08 PM" src="https://github.com/user-attachments/assets/6da18a6e-fecc-4274-82f6-f13b87d51830" />
+
 # Output:
+<img width="1600" height="610" alt="WhatsApp Image 2026-12-20 at 1 25 08 PM" src="https://github.com/user-attachments/assets/f338cb26-46eb-4e19-9c27-3bba8e3e5c65" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
